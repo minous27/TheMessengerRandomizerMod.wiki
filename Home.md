@@ -76,6 +76,14 @@ Once these steps are complete if your game is already running you may have to re
 Here are some example seed(s) that have been tested to be beatable (i mostly promise :3)
 
 * 39596
+* 40077
+* 4613
+* 33825
+* 39981
+* 51332
+
+**Advanced Seeds**
+* 3112 (beatable, very difficult)
 
 #### Teleport To HQ
 
