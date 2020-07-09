@@ -42,7 +42,7 @@ When you are ready to kick off a brand new seed:
 
 ##### NOTE ABOUT EARLY RANDOMIZER SEEDS
 
-Keep in mind that there is currently **NO LOGIC** in my seed generation code. This means that it is possible, and very likely, that a seed you generate will not be beatable and will cause a softlock at some point. If you are not really interested in messing around with likely unbeatable seeds then you can provide a pre-generated seed for your game to use. I...haven't added this into the game for you to do easily yet because I suck *BUT* I can show you how to do it behind the scenes.
+Keep in mind that there is currently **NO LOGIC** in my seed generation code. This means that it is possible, and very likely, that a seed you generate will not be beatable and will cause a softlock at some point. If you are not really interested in messing around with likely unbeatable seeds then you can provide a pre-generated seed for your game to use.
 
 #### Provide a Pre-Generated Seed
 
@@ -71,30 +71,18 @@ We can use the mod option save file to provide pre-generated seed numbers for th
 
 Once these steps are complete if your game is already running you may have to restart it for these changes to take effect. You are now ready to select the applicable save file and begin playing some randomizer!
 
-##### Example Seeds
-
-Here are some example seed(s) that have been tested to be beatable (i mostly promise :3)
-
-* 39596
-* 40077
-* 4613
-* 33825
-* 39981
-* 51332
-
-**Advanced Seeds**
-* 3112 (beatable, very difficult)
-
-#### Teleport To HQ
+#### Teleport To HQ/Ninja Village
 
 In v0.2, a new in-game mod option was added called *Teleport to HQ* that does exactly what you think it does. This was done for two reasons. First, I really liked it. It's honestly a function I kind of wish was in the vanilla game to help speed up luls in the metroidvania part of the game. Second, this kind of functionality really helps open up possibilities in randomizers as you can now be certain you can make it back to the ToT HQ no matter what items you have, preventing some soft locks.
+
+As of v0.2.3, I have added checks to not allow users to teleport while already in the HQ or in a Shop. This will help prevent weird issues that require a game restart. <3
+
+Also in v0.2.3 I have added the ability to teleport to Ninja Village from the mod options menu. This should significantly improve the experience of doing the old man quest chain. **HOWEVER! You will not start with this ability!** This option will become available once you have talked with the old man for the first time and picked up the seed. Afterwards, the ability should be available to use as you please.
 
 It is important to note that this teleport functionality can really mess with the game if used at inapporiate times or places. I'll list the ones I know below.
 
 * During Boss fights
 * During Cutscenes
-* While in a shop
-* While in the ToT HQ
 
 #### Checking The Game Logs
 
