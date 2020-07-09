@@ -84,6 +84,10 @@ It is important to note that this teleport functionality can really mess with th
 * During Boss fights
 * During Cutscenes
 
+#### Active Regular/Windmill Shurikens
+
+In v0.2.3, the Windmill Shuriken was added to the list of items you could find in the wild. But...the chest isn't always accessible...so how do you switch between the two? The answer is a **NEW MOD OPTION!** Once you find the Windmill Shuriken it will automatically equip. If you wish to switch between them, a Mod Option will be available to change between regular shurikens and windmill shurikens. No more having to go back to the shop to change!
+
 #### Checking The Game Logs
 
 I have added quite a bit of logging into the mod to allow us to know things about the randomizer and the seed you are playing. For example, when you start the file and begin play or generate a new seed the spoiler log that shows what items are where gets printed to the games log. If you wish to view this log and see that information, you can find it in the game's install directory (the same place where the games .exe file is). The file is called 'log.txt'. 
