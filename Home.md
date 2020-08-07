@@ -18,8 +18,7 @@ The early versions of the randomizer mod are not setup to do really nice and fun
 
 Until we get that working, you will need to set your game to be in this state to work well with the randomizer. If you are lazy like I am then I have a not-very-fun-but-still-more-fun-then-doing-it-yourself solution for you. Along with the zip file you grabbed for the randomizer mod there should also be a text file. This file is a properly configured game save file that contains three randomizer file slots ready to go for you. All you need to do is:
 
-1. Download the 'RandomizerSaveGame.txt' file from the [Release](https://github.com/minous27/TheMessengerRandomizerMod/releases) you installed.
-2. Place the file in save file location for the game
+1. Download the 'RandomizerSaveGame.txt' file from [the github project](https://github.com/minous27/TheMessengerRandomizerMod/blob/master/Randomizer_Save_File.txt).
     * By default that is located at _'C:\Users\youruserhere\AppData\LocalLow\Sabotage Studio\The Messenger'_.
 3. Backup your original 'SaveGame.txt' file.
 4. Rename the randomizer save file to 'SaveGame.txt'.
