@@ -60,6 +60,9 @@ It is important to note that this teleport functionality can really mess with th
 
 * During Boss fights
 * During Cutscenes
+* After Courage Note collection (corrupted future chase)
+  * Currently this is an expected action in logic, meaning it is possible rope dart is locked behind it. The only way to survive the chase is to use the teleport action. This causes a weird state that may cause issues the next time you die after use.
+  * It is recommended that if you teleport from the chase, quit to title after the save from the teleport before continuing the seed. Starting the file back up again will reset the state appropriately.
 
 #### Active Regular/Windmill Shurikens
 
