@@ -36,7 +36,7 @@ Just note that once you have used all three file slots you will need to repeat t
 #### Provide a Seed Generation File (v0.4+)
 As of v0.4 the seed generation logic was removed from the mod. This was mainly due to issues with the mod consistently generating the expected mappings for a particular seed. It was decided to centralize the generation logic in a public location to help combat this and make the mod code a _little_ more easy to manage.
 
-**Introducing [The Messenger Randomizer Seed Generation](https://gentle-kulfi-60e94b.netlify.app/) site!**
+**Introducing [The Messenger Randomizer Seed Generation](https://www.messengerrando.com/) site!**
 
 This site will be used to generate mappings and will provide you with a seed mapping txt file. That file contains all the info the mod needs to know in order to run a seed. More information about this site and its uses can be found on [The Messenger Randomizer Seed Generation wiki page](https://github.com/minous27/TheMessengerRandoGenSite/wiki). 
 
