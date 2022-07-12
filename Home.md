@@ -75,6 +75,13 @@ I have added quite a bit of logging into the mod to allow us to know things abou
 As an example, my install destination is _'drive_name:\Steam\steamapps\common\The Messenger\'_.
 
 ---
+## Trackers
+
+### [Jacksonbird's Tracker](https://github.com/Jacksonbird8237/TheMessengerItemTracker)
+
+Jacksonbird has a tracker created that anyone can use to keep track of checks. It is set up for basic and advanced seeds and allows you to drill down to each stage and see where checks are located. Just download the latest tag and open the html file to use it!
+
+---
 ### Contact Us
 ---
 
