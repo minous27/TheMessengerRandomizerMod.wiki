@@ -82,7 +82,7 @@ As an example, my install destination is _'drive_name:\Steam\steamapps\common\Th
 Jacksonbird has a tracker created that anyone can use to keep track of checks. It is set up for basic and advanced seeds and allows you to drill down to each stage and see where checks are located. Just download the latest tag and open the html file to use it!
 
 ---
-### Contact Us
+## Contact Us
 ---
 
 Any feedback on the randomizer would be greatly appreciated as it will only serve to improve the mod. If you wish to provide feedback/comments/issues or just want to stay up to date on the discussions, join [The Messenger Mods discord server!](https://discord.gg/xR5V8WH) The **#mod-discussion-general** channel would be a good place to start.
