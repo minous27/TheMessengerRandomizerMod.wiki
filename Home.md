@@ -14,6 +14,13 @@ Now that you are all installed and ready to play, lets take a look some of the f
 Please note that the below instructions are intended to be used on the latest version of the mod. If you wish to use and earlier version you can take a look at the [Legacy Instructions page](https://github.com/minous27/TheMessengerRandomizerMod/wiki/Legacy-Instructions).
 
 #### Setup Save File for Randomizer
+
+##### v0.4.2+ Automated Save File Setup
+Previously players had to download the rando save file and replace their own save file with it. After 3 seeds the player would have to perform this action again to get a fresh save. That was annoying so I finally got something built in to handle it for us. The new mod option in the main menu, "Reset Randomizer File Slot", will immediately replace your current save with a fresh rando save file ready for you to play.
+
+**PLEASE NOTE THAT BY PERFORMING THIS NEW FUNCTION THAT YOUR PREVIOUS SAVE FILE WILL IMMEDIATELY BE OVERWRITTEN. IF YOU WISH TO HOLD ON TO YOUR SAVE FILE MAKE SURE TO BACK IT UP BEFORE RUNNING THE NEW FUNCTION.**
+
+##### Prior to v0.4.2
 The early versions of the randomizer mod are not setup to do really nice and fun things for you like properly prepare the game to be in the state we intend to start a randomizer seed in. Currently you start:
 
 * In the Tower of Time HQ (right after the Linear portion of the game completes and the Metroid-vania starts)
